@@ -1,0 +1,15 @@
+# OpenFOAM generated files
+*.log
+*.foam
+processor*
+postProcessing/
+
+# ParaView temporary files
+*.pvsm
+
+# Mac system files
+.DS_Store
+
+# Python temporary files
+__pycache__/
+*.pyc
