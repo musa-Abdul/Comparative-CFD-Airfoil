@@ -105,3 +105,21 @@ Understanding the mesh structure is important because CFD simulations solve flui
 Today provided my first structured interaction with an OpenFOAM aerodynamic case. Instead of immediately running simulations, I focused on understanding how OpenFOAM organizes geometry, physical properties, mesh information, and numerical settings.
 
 This foundation will support the next stages where I will run the simulation, visualize results in ParaView, and later modify the geometry for a flat plate versus NACA 0012 comparison study.
+
+## First OpenFOAM Tutorial Case
+
+After locating the available OpenFOAM tutorials, I selected the airFoil2D case because it provides an introduction to aerodynamic simulations and relates closely to my planned flat plate and NACA 0012 comparison study.
+
+I created a CFD workspace inside the Ubuntu OpenFOAM environment and copied the tutorial case for further analysis.
+
+The case was stored in:
+
+/home/ubuntu/CFD_projects/airFoil2D
+
+The case structure was examined by inspecting the main OpenFOAM directories:
+
+- 0: Initial and boundary conditions
+- constant: Physical properties and mesh information
+- system: Solver settings and numerical schemes
+
+This served as my first step toward understanding how OpenFOAM handles aerodynamic simulations before developing my own geometry.
